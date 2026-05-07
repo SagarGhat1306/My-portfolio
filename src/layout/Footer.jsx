@@ -1,10 +1,12 @@
 import { Github, Linkedin, Twitter, Heart } from "lucide-react";
 
 const socialLinks = [
-  { icon: Github, href: "#", label: "GitHub" },
-  { icon: Linkedin, href: "#", label: "LinkedIn" },
-  { icon: Twitter, href: "#", label: "Twitter" },
+  { icon: Github, href: "https://github.com/SagarGhat1306/", label: "GitHub" },
+  { icon: Linkedin, href: "https://www.linkedin.com/in/sagar-ghat-72a9b82b4/", label: "LinkedIn" },
+
 ];
+
+
 
 const footerLinks = [
   { href: "#about", label: "About" },
@@ -36,6 +38,7 @@ export const Footer = () => {
               <a
                 key={link.href}
                 href={link.href}
+                target="_blank"
                 className="text-sm text-muted-foreground hover:text-foreground transition-colors"
               >
                 {link.label}

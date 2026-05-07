@@ -49,22 +49,23 @@ export const About = () => {
 
             <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
               <p>
-                I'm a passionate software engineer with over 5 years of
-                experience crafting digital products that make a difference. My
-                journey started with a curiosity for how things work on the web,
-                and it has evolved into a deep expertise in modern frontend
-                technologies.
+              I’m a passionate software engineer with hands-on experience 
+              building modern web applications. My journey started with curiosity
+              about how the web works, which grew into a strong interest in creating 
+              scalable and impactful digital products.
               </p>
               <p>
-                I specialize in React, Next.js, and TypeScript, building
-                everything from sleek landing pages to complex enterprise
-                applications. My approach combines technical excellence with a
-                keen eye for design and user experience.
+              I specialize in the MERN stack, working with React, Next.js, 
+              and TypeScript to build everything from user-friendly interfaces 
+              to full-stack applications. I also have experience integrating AI/LLM 
+              features like chatbots and APIs, along with working on REST APIs, 
+              authentication, and real-time systems.
               </p>
               <p>
-                When I'm not coding, you'll find me exploring new technologies,
-                contributing to open-source projects, or sharing knowledge with
-                the developer community.
+              Beyond coding, I focus on building scalable, optimized systems with good architecture. 
+              I’m interested in full-stack web and mobile app development, 
+              and I have worked with tools like AWS, Docker, 
+              and CI/CD to ensure reliable and efficient deployments.
               </p>
             </div>
 

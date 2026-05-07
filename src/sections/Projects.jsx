@@ -2,39 +2,48 @@ import { ArrowUpRight, Github } from "lucide-react";
 import { AnimatedBorderButton } from "@/components/AnimatedBorderButton";
 const projects = [
   {
-    title: "Fintech Dashboard",
+    title: "Forever - E Commerce Web Application",
     description:
-      "A comprehensive financial analytics platform with real-time data visualization, portfolio management, and AI-powered insights.",
+    " A sleek, high-performance shopping platform featuring curated fashion collections, seamless multi-currency checkout, and personalized style recommendations for the modern trendsetter.",
     image: "/projects/project1.png",
-    tags: ["React", "Typescript", "NodeJS"],
-    link: "#",
-    github: "#",
+    tags: ["React.js", "MongoDB", "Redis", "Tailwind", "AWS" , "Express" , "CI/CD"],
+    link: "https://vrihaa-creation.vercel.app/",
+    github: "https://github.com/SagarGhat1306/vrihaacreation_final",
   },
   {
-    title: "E-Commerce Platform",
+    title: "Grocery - AI-Powered E - Commerce Web App",
     description:
-      "A full-featured e-commerce solution with inventory management, payment processing, and analytics dashboard.",
+      "An intelligent grocery ecosystem featuring automated restocking, real-time price tracking, and AI-driven meal planning for a frictionless, data-powered shopping experience.",
     image: "/projects/project2.png",
-    tags: ["Next.js", "Stripe", "PostgreSQL", "Tailwind"],
-    link: "#",
+    tags: ["React.js", "MongoDB", "Redis", "Tailwind", "AWS","Docker","Express","CI/CD"],
+    link: "http://13.126.98.63/",
     github: "#",
   },
   {
-    title: "AI Writing Assistant",
+    title: "Porfolio",
     description:
-      "An intelligent writing tool powered by GPT-4, helping users create better content faster.",
+      "A visually immersive developer portfolio featuring fluid scroll animations, interactive 3D components, and seamless page transitions powered by Framer Motion for a high-impact user experience.",
     image: "/projects/project3.png",
-    tags: ["React", "OpenAI", "Python", "FastAPI"],
-    link: "#",
-    github: "#",
+    tags: ["React", "Tailwind"],
+    link: "https://vinayak-portfolio-navy.vercel.app/",
+    github: "https://github.com/SagarGhat1306/Vinayak_portfolio",
   },
   {
-    title: "Project Management Tool",
+    title: "Finance Dashboard",
     description:
-      "A collaborative workspace for teams with real-time updates, task tracking, and integrations.",
+      "A high-performance financial dashboard featuring real-time asset tracking, interactive spending heatmaps, and automated budget forecasting with a sleek, motion-enhanced interface.",
     image: "/projects/project4.png",
-    tags: ["Next.js", "Socket.io", "MongoDB", "Redis"],
-    link: "#",
+    tags: ["React.js", "Tailwind", "MongoDB", "Redis"],
+    link: "https://finance-dahshboard.vercel.app/",
+    github: "https://github.com/SagarGhat1306/FinanceDahshboard",
+  },
+  {
+    title: "Peppermint Website",
+    description:
+      "A scalable, end-to-end web solution featuring dynamic content management, secure JWT authentication, and optimized PostgreSQL data handling delivered through a responsive, high-performance React interface.",
+    image: "/projects/project5.png",
+    tags: ["React.js", "Express.js", "MongoDB", "Redis", "AWS"],
+    link: "https://peppermint.co.in/",
     github: "#",
   },
 ];
@@ -87,7 +96,7 @@ export const Projects = () => {
                 {/* Overlay Links */}
                 <div className="absolute inset-0 flex items-center justify-center gap-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                   <a
-                    href={project.link}
+                    href={project.link}  target="_blank"
                     className="p-3 rounded-full glass hover:bg-primary hover:text-primary-foreground transition-all"
                   >
                     <ArrowUpRight className="w-5 h-5" />

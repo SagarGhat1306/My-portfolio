@@ -17,7 +17,7 @@ const projects = [
     image: "/projects/project2.png",
     tags: ["React.js", "MongoDB", "Redis", "Tailwind", "AWS","Docker","Express","CI/CD"],
     link: "http://13.126.98.63/",
-    github: "#",
+    github: "https://github.com/SagarGhat1306/Ai-Powerd-Grocery-Web-Application",
   },
   {
     title: "Porfolio",

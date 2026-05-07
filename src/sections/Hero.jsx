@@ -110,7 +110,7 @@ export const Hero = () => {
               <Button size="lg">
                 Contact Me <ArrowRight className="w-5 h-5" />
               </Button>
-            <a href="/MY_RESUME_SAGAR_GHAT.pdf" download>
+            <a href="/RESUME_SAGAR_GHAT.pdf" download>
               <AnimatedBorderButton>
                 <Download className="w-5 h-5" />
                 Download CV

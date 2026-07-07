@@ -7,7 +7,7 @@ const projects = [
     " A sleek, high-performance shopping platform featuring curated fashion collections, seamless multi-currency checkout, and personalized style recommendations for the modern trendsetter.",
     image: "/projects/project1.png",
     tags: ["React.js", "MongoDB", "Redis", "Tailwind", "AWS" , "Express" , "CI/CD"],
-    link: "https://vrihaa-creation.vercel.app/",
+    link: "https://vrihaacreation-frontend.vercel.app/",
     github: "https://github.com/SagarGhat1306/vrihaacreation_final",
   },
   {
@@ -16,8 +16,16 @@ const projects = [
       "An intelligent grocery ecosystem featuring automated restocking, real-time price tracking, and AI-driven meal planning for a frictionless, data-powered shopping experience.",
     image: "/projects/project2.png",
     tags: ["React.js", "MongoDB", "Redis", "Tailwind", "AWS","Docker","Express","CI/CD"],
-    link: "http://13.126.98.63/",
+    link: "https://grocery-frontend-beta-seven.vercel.app/",
     github: "https://github.com/SagarGhat1306/Ai-Powerd-Grocery-Web-Application",
+  },
+  {
+    title: "AI PDF CHAT",
+    description:"AI-powered document analysis platform that enables users to upload PDFs and other documents, chat with them using Retrieval-Augmented Generation (RAG), and receive accurate, context-aware answers. Features include document summarization, semantic search, key information extraction, and AI-generated reports.",
+    image: "/projects/project6.png",
+    tags: ["React", "Tailwind" , "MongoDB" , "RAG" , "Node.js" ],
+    link: "https://github.com/SagarGhat1306/AI-PDF-CHAT",
+    github: "https://github.com/SagarGhat1306/AI-PDF-CHAT",
   },
   {
     title: "Porfolio",
@@ -28,6 +36,7 @@ const projects = [
     link: "https://vinayak-portfolio-navy.vercel.app/",
     github: "https://github.com/SagarGhat1306/Vinayak_portfolio",
   },
+
   {
     title: "Finance Dashboard",
     description:
@@ -44,6 +53,15 @@ const projects = [
     image: "/projects/project5.png",
     tags: ["React.js", "Express.js", "MongoDB", "Redis", "AWS"],
     link: "https://peppermint.co.in/",
+    github: "#",
+  },
+  {
+    title: "Intimasia Website",
+    description:
+      "A scalable, end-to-end web solution featuring dynamic content management, secure JWT authentication, and optimized MongoDB data handling delivered through a responsive, high-performance React interface.",
+    image: "/projects/project7.png",
+    tags: ["React.js", "Express.js", "MongoDB", "Redis", "AWS"],
+    link: "https://www.intimasia.in/home",
     github: "#",
   },
 ];
